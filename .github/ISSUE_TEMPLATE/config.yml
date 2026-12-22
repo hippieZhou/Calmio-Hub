@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 社区讨论 / Discussions
+    url: https://github.com/hippieZhou/Calmio-Hub/discussions
+    about: 分享你的声音明信片配方、交流使用心得或提出开放式建议
+  - name: 📦 版本发布 / Releases
+    url: https://github.com/hippieZhou/Calmio-Hub/releases
+    about: 查看「轻静 Calmio」最新更新日志与版本说明

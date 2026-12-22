@@ -1,0 +1,45 @@
+name: 🎵 音源 / 视觉特效建议
+description: 推荐希望收录的自然白噪音音源、动态氛围视觉特效或精选声景配方
+title: "[Resource]: "
+labels: ["resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果你有喜爱的自然环境音、禅意/流体视觉特效灵感，或想要推荐一套精选声景组合，欢迎在这里提交建议！
+
+  - type: dropdown
+    id: resource-type
+    attributes:
+      label: 建议类型
+      options:
+        - 自然白噪音音源
+        - 动态氛围视觉特效
+        - 精选声景组合配方
+    validations:
+      required: true
+
+  - type: input
+    id: resource-name
+    attributes:
+      label: 建议名称
+      description: 给这项音源、视觉特效或声景组合起一个简洁优美的名称
+      placeholder: 例如：屋檐落雨 / 枯山水沙纹 / 夏夜萤火
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 氛围描述与适用场景
+      description: 描述期望的听觉质感、视觉风格（含浅/深色主题设想）及适用场景（专注 / 助眠 / 冥想等）
+      placeholder: 例如：低频柔和的远雷配细密雨声，适合深夜深度阅读……
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: 参考素材或灵感来源（可选）
+      description: 如有 CC0 免费音频链接（如 Freesound）或视觉参考图/视频链接，欢迎附上
+      placeholder: 在此粘贴参考链接或截图
