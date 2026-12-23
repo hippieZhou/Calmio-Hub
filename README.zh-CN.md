@@ -54,4 +54,10 @@
 
 ---
 
+## 🔒 隐私政策
+
+轻静 Calmio 坚持本地离线优先，无账号、无广告、无追踪。完整条款请参阅 [隐私政策](./docs/PRIVACY.zh-CN.md)（[English Privacy Policy](./docs/PRIVACY.md)）。
+
+---
+
 感谢每一位使用并支持 **轻静 Calmio** 的朋友。愿每一段温柔的环境音，都能陪你度过专注而宁静的时光。

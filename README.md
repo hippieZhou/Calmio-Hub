@@ -54,4 +54,10 @@ No coding knowledge is needed—simply click **[New Issue](https://github.com/hi
 
 ---
 
+## 🔒 Privacy Policy
+
+Calmio is local-first with no accounts, no ads, and no tracking. Read the full [Privacy Policy](./docs/PRIVACY.md) ([简体中文隐私政策](./docs/PRIVACY.zh-CN.md)).
+
+---
+
 Thank you for using and supporting **Calmio**. May every gentle soundscape bring calm and focus to your day.
