@@ -1,4 +1,8 @@
-# Calmio · Community & Feedback Hub
+<p align="center">
+  <img src="./assets/AppIcon.png" alt="Calmio App Icon" width="96" />
+</p>
+
+<h1 align="center">Calmio · Community &amp; Feedback Hub</h1>
 
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> | <strong>English</strong>
@@ -7,15 +11,14 @@
 > **Find stillness. Stay in flow.**  
 > Welcome to the official community and feedback hub for **Calmio** (轻静). This repository is the place to report issues, share feature ideas, request new ambient sounds or visual effects, and connect with other Calmio users.
 
-<p align="center">
-  <img src="./assets/welcome.png" alt="Calmio Preview" width="100%" />
-</p>
-
 ---
 
 ## 📥 Download & Install
 
-- **Microsoft Store (Recommended)**: [Get Calmio on Microsoft Store](#) *(Coming soon — direct Store link will be updated upon release)*
+<a href="https://apps.microsoft.com/detail/9P2KLD7TV3L0?referrer=appbadge&mode=full" target="_blank" rel="noopener noreferrer">
+  <img src="https://get.microsoft.com/images/en-us%20light.svg" alt="Get it from Microsoft" width="200" />
+</a>
+
 - **System Requirements**: Windows 10 (1809 or later) / Windows 11
 
 ---
@@ -28,6 +31,39 @@
 - **Dynamic Ambient Visuals**: Fluid waves, window raindrops, aurora shaders, zen breathing auras, and daily Bing wallpapers—complete with Light/Dark theme adaptation and subtle audio-reactive motion.
 - **Immersive Focus Experience**: Fullscreen and Picture-in-Picture modes, sleep timer, system tray quick controls, and playback keep-awake support.
 - **Soundscape Postcards**: Export your custom mix as a high-resolution visual postcard with an embedded QR code—share effortlessly and restore lossless recipes via link or image.
+
+---
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/store-01-home-en-US-1920x1080.png" alt="Home" width="420" /><br />
+      <strong>Home &amp; Curated Soundscapes</strong>
+    </td>
+    <td align="center">
+      <img src="./assets/store-02-categories-en-US-1920x1080.png" alt="Categories" width="420" /><br />
+      <strong>Categories &amp; Atmosphere Explorer</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/store-03-studio-en-US-1920x1080.png" alt="Studio" width="420" /><br />
+      <strong>Studio Multi-Track Mixer</strong>
+    </td>
+    <td align="center">
+      <img src="./assets/store-04-library-en-US-1920x1080.png" alt="Library" width="420" /><br />
+      <strong>Personal Soundscape Library</strong>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./assets/store-05-player-en-US-1920x1080.png" alt="Player" width="420" /><br />
+      <strong>Immersive Player &amp; Focus Mode</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
